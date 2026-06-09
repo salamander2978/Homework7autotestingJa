@@ -1,0 +1,17 @@
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/design/designpages/MainPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/design/designpages/Page.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/design/designtests/BasicTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/design/designtests/MainTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/AccountsOverviewPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/FactoryPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/ForgotLoginInfoPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/HomePage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/RegisterPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factory/factorypages/RegistrationSuccessPage.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factorytests/EmptyLoginSubmissionTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factorytests/ForgotLoginInfoDeadEndTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factorytests/LoginTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/factorytests/RegisterNewUserTest.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/framework/core/drivers/MyDriver.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/framework/core/lib/ParaBankPageURLs.java
+/Users/salamander/template-of-autoframework-Java-2026/paraBankForStudents/src/test/java/com/stv/framework/core/utils/Waiters.java
